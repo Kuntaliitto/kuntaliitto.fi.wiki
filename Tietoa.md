@@ -1,0 +1,1 @@
+Mitä alustalla voi ratkaista, miten se tehdään ja mitä muuta voi ottaa huomioon. Avoimen kehittämisen mallilla olet tervetullut contribuoimaan dokumentaatioon, koodiin tai prototyyppeihin/visualiikkaan/toimintaan tai miksei myös demosisältöön
