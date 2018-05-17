@@ -1,0 +1,3 @@
+Tietotyypit määrittävät minkälaista sisältöä _pääsääntöisesti_ voidaan tallentaa. Tietotyypit eivät ole kuitenkaan ainoita palikkatalon rakennuspalikoita, sillä sisältöhallintajärjestelmällä voidaan luoda myös rikasta sisältöä legopalikkatyyppisellä työkalulla (paragraphs -lisäosa).
+
+Tietotyypit kertovat miten sisältö paketoidaan tietokantaan. Näkymät ja sivupohjat sitten määrittävät miten sisältö näyttäytyy.
