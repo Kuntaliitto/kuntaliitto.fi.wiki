@@ -1,3 +1,3 @@
-WCAG 2.0 AA
-i18n -yhteensopiva
-Helppokäyttöinen admin-teema
+* WCAG 2.1
+* i18n -yhteensopiva
+* Helppokäyttöinen admin-teema
