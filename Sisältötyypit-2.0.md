@@ -1,6 +1,6 @@
-Artikkeli
-Sivu
-Etusivu
-Palvelu
-Palvelukortti
+* Artikkeli
+* Sivu
+* Etusivu
+* Palvelu
+* Palvelukortti
 
