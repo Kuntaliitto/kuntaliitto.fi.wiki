@@ -75,4 +75,8 @@ Nostotyypit:
   * Referenssi yhteystietoon
   * Kuinka monta, Sort by, Sort direction
 * Sivukohtainen nosto / Uudelleenkäytettävä nosto (Toimitus tekee)
+* Kaksi nostoa rinnakkain / Neljä nostoa rinnakkain
 * Lomakkeen upotus
+
+Valikko:
+* Main menu / Päävalikko (käännettävissä)
