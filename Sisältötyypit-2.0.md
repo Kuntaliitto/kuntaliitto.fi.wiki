@@ -53,7 +53,17 @@
   * Kieli
   * Kuva (relaatio) / (do not show picture [])
   * Yhteydet: Puhelinnumero (do not show mobile []), Kännykkä, Sähköposti, Twitter
-  * 
+  * Luokittelu: Tiimi, Yksikkö, Organisaatio
+  * AD Group
+  * Palvelee ruotsiksi []
+  * Vastuualueet (do not show responsibilities [] )
+  * Palvelutiedot: Otsikko, Kuvaus
+  * Viittaus drupal -käyttäjään
+  * Lisätietoa -kenttä
+  * Älä näytä henkilöstöhakemistossa []
+  * Do not update from AD [] 
+  * Updated from (AD), Update IP (AD), Update time (AD)
+ 
 
 Nostotyypit:
 * Luokitteluun pohjautuva nosto
