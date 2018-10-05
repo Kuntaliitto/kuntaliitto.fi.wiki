@@ -1,6 +1,68 @@
-* Artikkeli
 * Sivu
-* Etusivu
-* Palvelu
-* Palvelukortti
+  * Kieli
+  * Otsikko
+  * Sisältö / Leipäteksti 
+  * Nosto
+  * Yleiset: Valikko, Versiointi, Ajastus, Polku, Hakukoneesta exlude, Sitemap
+  * Julkaisutiedot: Draft, Julkaistu, Julkaisematon
 
+* Artikkeli
+  * Tyyppi: Ajankohtaista, Kuulutus, Asiantuntijalausunto, Tiedote, Yleiskirje, Uutinen (Oikeudet: By term)
+  * Kieli
+  * Otsikko
+  * Yläotsikko
+  * Media: Yläreunan kuva tai upotus (Kuva, Video, Ulkoinen video)
+  * Sisältö / Leipäteksti
+  * Liitteet
+  * Tagit: Aihealueet, Asiasanat, Kunnat
+  * Sisällöstä vastaava henkilö: yhteyshenkilö(t)
+  * Nostot: Yleinen otsikko ja nostosisällöt
+  * Yleiset: Kommentointi, Versiointi, Ajastus, Polku, Hakukoneesta exlude, Sitemap, Promo
+  * Julkaisutiedot: Draft, Julkaistu, Julkaisematon
+
+* Etusivu
+* Markkinointisivu/Landingpage
+* (Brandisivusto/Alisivusto)
+* Palvelu
+* Palvelupiste/Asiointipiste
+
+* Blogi/Blogikirjoitus
+  * Luokittelu: blogi
+  * Luokittelu: kirjoittaja(t)
+  * Luokittelu: blogin asiasanat
+
+* Nyt-elementti/Häiriötiedotus 
+  * Pysyvä
+  * Käyttäjä voi piilottaa (lohko näyttää sisällön/hideactivitiesblock)
+
+* Kirja
+* Kirjan sivu(t)
+  * Otsikko
+  * Yläotsikko
+  * Media: Yläreunan kuva tai upotus (Kuva, Video, Ulkoinen video)
+  * Sisältö / Leipäteksti
+  * Liitteet
+  * Tagit: Aihealueet, Asiasanat, Kunnat
+  * Sisällöstä vastaava henkilö: yhteyshenkilö(t)
+  * Nostot
+
+* Yhteystiedot/Henkilökortti
+  * Etunimi
+  * Sukunimi
+  * Titteli
+  * Kieli
+  * Kuva (relaatio) / (do not show picture [])
+  * Yhteydet: Puhelinnumero (do not show mobile []), Kännykkä, Sähköposti, Twitter
+  * 
+
+Nostotyypit:
+* Luokitteluun pohjautuva nosto
+  * Otsikko
+  * More linkki
+  * Sisältötyyppi
+  * Luokittelu
+* Yhteystieto:
+  * Referenssi yhteystietoon
+  * Kuinka monta, Sort by, Sort direction
+* Sivukohtainen nosto / Uudelleenkäytettävä nosto (Toimitus tekee)
+* Lomakkeen upotus
