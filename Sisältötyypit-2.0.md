@@ -1,9 +1,9 @@
-* Sivu
-  * Kieli
-  * Otsikko
-  * Sisältö / Leipäteksti 
-  * Nosto
-  * Yleiset: Valikko, Versiointi, Ajastus, Polku, Hakukoneesta exlude, Sitemap
+* Sivu [ ]
+  * Kieli [ ]
+  * Otsikko [ ]
+  * Sisältö / Leipäteksti [ ]
+  * Nosto [ ]
+  * Yleiset: Valikko [ ], Versiointi [ ], Ajastus [ ], Polku [ ], Hakukoneesta exlude, Sitemap
   * Julkaisutiedot: Draft, Julkaistu, Julkaisematon
 
 * Artikkeli
