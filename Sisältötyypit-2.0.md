@@ -1,9 +1,11 @@
-* Sivu [ ]
-  * Kieli [ ]
-  * Otsikko [ ]
-  * Sisältö / Leipäteksti [ ]
-  * Nosto [ ]
-  * Yleiset: Valikko [ ], Versiointi [ ], Ajastus [ ], Polku [ ], Hakukoneesta exlude, Sitemap
+[x] osoittaa asian olevan kunnossa
+
+* Sivu [x]
+  * Kieli [x]
+  * Otsikko [x]
+  * Sisältö / Leipäteksti [x]
+  * Nosto [x]
+  * Yleiset: Valikko [x], Versiointi [x], Ajastus [x], Polku [x], Hakukoneesta exlude, Sitemap
   * Julkaisutiedot: Draft, Julkaistu, Julkaisematon
 
 * Artikkeli
