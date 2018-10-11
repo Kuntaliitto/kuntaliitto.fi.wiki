@@ -80,5 +80,12 @@ Nostotyypit:
 * Kaksi nostoa rinnakkain / Neljä nostoa rinnakkain
 * Lomakkeen upotus
 
+Luokittelut:
+* Tyyppi: Ajankohtaista, Kuulutus, Asiantuntijalausunto, Tiedote, Yleiskirje, Uutinen
+* Kanava
+* Asiasanat
+* Kohderyhmät
+* Kunnat
+
 Valikko:
 * Main menu / Päävalikko (käännettävissä)
