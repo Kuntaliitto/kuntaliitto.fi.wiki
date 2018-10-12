@@ -3,23 +3,25 @@
 * Sivu [x]
   * Kieli [x]
   * Otsikko [x]
+  * SEO otsikko [x]
   * Sisältö / Leipäteksti [x]
   * Nosto [x]
   * Yleiset: Valikko [x], Versiointi [x], Ajastus [x], Polku [x], Hakukoneesta exlude, Sitemap
   * Julkaisutiedot: Draft, Julkaistu, Julkaisematon
 
-* Artikkeli
-  * Tyyppi: Ajankohtaista, Kuulutus, Asiantuntijalausunto, Tiedote, Yleiskirje, Uutinen (Oikeudet: By term)
+* Artikkeli [x]
+  * Tyyppi: Ajankohtaista, Kuulutus, Asiantuntijalausunto, Tiedote, Yleiskirje, Uutinen (Oikeudet: By term) [x]
   * Kieli
-  * Otsikko
+  * Otsikko [x]
+  * SEO otsikko [x]
   * Yläotsikko
   * Media: Yläreunan kuva tai upotus (Kuva, Video, Ulkoinen video)
-  * Sisältö / Leipäteksti
+  * Sisältö / Leipäteksti [x]
   * Liitteet
-  * Tagit: Aihealueet, Asiasanat, Kunnat
+  * Tagit: Aihealueet [x], Asiasanat [x], Kunnat [x] 
   * Sisällöstä vastaava henkilö: yhteyshenkilö(t)
   * Nostot: Yleinen otsikko ja nostosisällöt
-  * Yleiset: Kommentointi, Versiointi, Ajastus, Polku, Hakukoneesta exlude, Sitemap, Promo
+  * Yleiset: Kommentointi, Versiointi [x], Ajastus [x], Polku [x], Hakukoneesta exlude, Sitemap, Promo
   * Julkaisutiedot: Draft, Julkaistu, Julkaisematon
 
 * Etusivu
