@@ -50,23 +50,23 @@
   * Sisällöstä vastaava henkilö: yhteyshenkilö(t)
   * Nostot
 
-* Yhteystiedot/Henkilökortti
-  * Etunimi
-  * Sukunimi
-  * Titteli
-  * Kieli
-  * Kuva (relaatio) / (do not show picture [])
-  * Yhteydet: Puhelinnumero (do not show mobile []), Kännykkä, Sähköposti, Twitter
-  * Luokittelu: Tiimi, Yksikkö, Organisaatio
-  * AD Group
-  * Palvelee ruotsiksi []
-  * Vastuualueet (do not show responsibilities [] )
-  * Palvelutiedot: Otsikko, Kuvaus
+* Yhteystiedot/Henkilökortti [x]
+  * Etunimi [x]
+  * Sukunimi [x]
+  * Titteli [x]
+  * Kieli [x]
+  * Kuva (relaatio) / (do not show picture []) 
+  * Yhteydet: Puhelinnumero (do not show mobile []), Kännykkä, Sähköposti, Twitter [x]
+  * Luokittelu: Tiimi, Yksikkö, Organisaatio [x]
+  * AD Group [x]
+  * Palvelee ruotsiksi [] [x]
+  * Vastuualueet (do not show responsibilities [] ) [x]
+  * Palvelutiedot: Otsikko, Kuvaus [x]
   * Viittaus drupal -käyttäjään
-  * Lisätietoa -kenttä
-  * Älä näytä henkilöstöhakemistossa []
-  * Do not update from AD [] 
-  * Updated from (AD), Update IP (AD), Update time (AD)
+  * Lisätietoa -kenttä [x]
+  * Älä näytä henkilöstöhakemistossa [] [x]
+  * Do not update from AD [] [x]
+  * Updated from (AD), Update IP (AD), Update time (AD) [x]
  
 
 Nostotyypit:
@@ -82,12 +82,12 @@ Nostotyypit:
 * Kaksi nostoa rinnakkain / Neljä nostoa rinnakkain
 * Lomakkeen upotus
 
-Luokittelut:
+Luokittelut: [x]
 * Tyyppi: Ajankohtaista, Kuulutus, Asiantuntijalausunto, Tiedote, Yleiskirje, Uutinen
-* Kanava
-* Asiasanat
-* Kohderyhmät
-* Kunnat
+* Kanava [x]
+* Asiasanat [x]
+* Kohderyhmät [x]
+* Kunnat [x]
 
 Valikko:
 * Main menu / Päävalikko (käännettävissä)
