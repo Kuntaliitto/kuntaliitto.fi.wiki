@@ -19,7 +19,7 @@
   * Sisältö / Leipäteksti [x]
   * Liitteet
   * Tagit: Aihealueet [x], Asiasanat [x], Kunnat [x] 
-  * Sisällöstä vastaava henkilö: yhteyshenkilö(t)
+  * Sisällöstä vastaava henkilö: yhteyshenkilö(t) [x]
   * Nostot: Yleinen otsikko ja nostosisällöt
   * Yleiset: Kommentointi, Versiointi [x], Ajastus [x], Polku [x], Hakukoneesta exlude, Sitemap, Promo
   * Julkaisutiedot: Draft, Julkaistu, Julkaisematon
@@ -75,8 +75,8 @@ Nostotyypit:
   * More linkki
   * Sisältötyyppi
   * Luokittelu
-* Yhteystieto:
-  * Referenssi yhteystietoon
+* Yhteystieto: [x]
+  * Referenssi yhteystietoon [x]
   * Kuinka monta, Sort by, Sort direction
 * Sivukohtainen nosto / Uudelleenkäytettävä nosto (Toimitus tekee)
 * Kaksi nostoa rinnakkain / Neljä nostoa rinnakkain
