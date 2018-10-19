@@ -29,6 +29,7 @@
 * (Brandisivusto/Alisivusto)
 * Palvelu
 * Palvelupiste/Asiointipiste
+* Verkkolomake
 
 * Blogi/Blogikirjoitus [x]
   * Luokittelu: blogi [x]
