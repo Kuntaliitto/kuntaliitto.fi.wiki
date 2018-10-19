@@ -30,10 +30,10 @@
 * Palvelu
 * Palvelupiste/Asiointipiste
 
-* Blogi/Blogikirjoitus
-  * Luokittelu: blogi
-  * Luokittelu: kirjoittaja(t)
-  * Luokittelu: blogin asiasanat
+* Blogi/Blogikirjoitus [x]
+  * Luokittelu: blogi [x]
+  * Luokittelu: kirjoittaja(t) [x]
+  * Luokittelu: blogin asiasanat [x]
   * Oikeus: Bloggausrooli
 
 * Nyt-elementti/Häiriötiedotus [x]
