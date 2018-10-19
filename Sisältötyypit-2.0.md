@@ -11,10 +11,10 @@
 
 * Artikkeli [x]
   * Tyyppi: Ajankohtaista, Kuulutus, Asiantuntijalausunto, Tiedote, Yleiskirje, Uutinen (Oikeudet: By term) [x]
-  * Kieli
+  * Kieli [x]
   * Otsikko [x]
   * SEO otsikko [x]
-  * Yläotsikko
+  * Yläotsikko [x]
   * Media: Yläreunan kuva tai upotus (Kuva, Video, Ulkoinen video)
   * Sisältö / Leipäteksti [x]
   * Liitteet
