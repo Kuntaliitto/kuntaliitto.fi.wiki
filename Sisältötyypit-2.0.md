@@ -34,6 +34,7 @@
   * Luokittelu: blogi
   * Luokittelu: kirjoittaja(t)
   * Luokittelu: blogin asiasanat
+  * Oikeus: Bloggausrooli
 
 * Nyt-elementti/Häiriötiedotus [x]
   * Pysyvä
