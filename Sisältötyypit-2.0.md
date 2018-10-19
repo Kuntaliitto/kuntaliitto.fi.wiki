@@ -35,9 +35,9 @@
   * Luokittelu: kirjoittaja(t)
   * Luokittelu: blogin asiasanat
 
-* Nyt-elementti/Häiriötiedotus 
+* Nyt-elementti/Häiriötiedotus [x]
   * Pysyvä
-  * Käyttäjä voi piilottaa (lohko näyttää sisällön/hideactivitiesblock)
+  * Käyttäjä voi piilottaa (lohko näyttää sisällön/hideactivitiesblock) [x]
 
 * Kirja [x]
 * Kirjan sivu(t) [x]
