@@ -72,11 +72,14 @@
  
 
 Nostotyypit:
-* Luokitteluun pohjautuva nosto
-  * Otsikko
-  * More linkki
-  * Sisältötyyppi
-  * Luokittelu
+* Luokitteluun pohjautuva nosto: ```taxonomy``` [x]
+  * Otsikko [x]
+  * More -linkki [x]
+  * Luokittelu [x]
+  * Items to display [x]
+  * Sort by [x]
+  * Sort direction [x]
+  * Entity browser: ```Taxonomy terms```, View: ```Content by terms```, Hook: ```kuntafibase_paragraphs_preprocess_paragraph__taxonomy```
 * Yhteystieto: [x]
   * Referenssi yhteystietoon [x]
   * Kuinka monta, Sort by, Sort direction
