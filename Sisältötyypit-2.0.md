@@ -71,7 +71,7 @@
   * Updated from (AD), Update IP (AD), Update time (AD) [x]
  
 
-Nostotyypit:
+Nostotyypit / Paragraph types:
 * Luokitteluun pohjautuva nosto: ```taxonomy``` [x]
   * Otsikko [x]
   * More -linkki [x]
@@ -79,7 +79,7 @@ Nostotyypit:
   * Items to display [x]
   * Sort by [x]
   * Sort direction [x]
-  * Entity browser: ```Taxonomy terms```, View: ```Content by terms```, Hook: ```kuntafibase_paragraphs_preprocess_paragraph__taxonomy```
+  * Entity browser: ```taxonomy_terms```, View: ```content_by_taxonomy_term```, Hook: ```kuntafibase_paragraphs_preprocess_paragraph__taxonomy```
 * Yhteystieto: [x]
   * Referenssi yhteystietoon [x]
   * Kuinka monta, Sort by, Sort direction
